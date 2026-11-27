@@ -1,17 +1,19 @@
-/* Color Variables — edit these to match MedRemind's exact palette */
+/* Soft Dark Mode Palette — low glare, easy on the eyes */
 :root {
-  --bg-color: #22495c;
-  --card-bg: #ffffff;
-  --primary: #2a8c82;
-  --primary-hover: #217169;
-  --secondary: #3b6e8c;
-  --secondary-hover: #2f5972;
-  --text-main: #1f2d3d;
-  --text-muted: #5a6a7a;
-  --border-soft: #e2ecea;
-  --accent-soft: #e7f4f2;
-  --warning-bg: #fff8eb;
-  --warning-text: #7a5210;
+  --bg-color: #13181c;
+  --card-bg: #1b2228;
+  --primary: #38948a;
+  --primary-hover: #2f7d75;
+  --secondary: #4a7899;
+  --secondary-hover: #3d6582;
+  --text-main: #e4eaef;
+  --text-muted: #9aa8b4;
+  --border-soft: #2a343d;
+  --accent-soft: #1e3333;
+  --accent-text: #72c4bb;
+  --warning-bg: #262117;
+  --warning-border: #3d331f;
+  --warning-text: #dfbe78;
 }
 
 /* Base Reset */
@@ -51,13 +53,14 @@ body {
   width: 64px;
   height: 64px;
   background-color: var(--accent-soft);
-  color: var(--primary);
+  color: var(--accent-text);
+  border: 1px solid rgba(114, 196, 187, 0.2);
   border-radius: 18px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   margin-bottom: 12px;
-  box-shadow: 0 4px 12px rgba(42, 140, 130, 0.12);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
 }
 
 .header h1 {
@@ -73,7 +76,7 @@ body {
   padding: 4px 12px;
   font-size: 0.8rem;
   font-weight: 600;
-  color: var(--primary);
+  color: var(--accent-text);
   background-color: var(--accent-soft);
   border-radius: 999px;
 }
@@ -84,13 +87,17 @@ body {
   color: var(--text-muted);
 }
 
+.intro-text strong {
+  color: var(--text-main);
+}
+
 /* Step Cards */
 .card {
   background-color: var(--card-bg);
   border: 1px solid var(--border-soft);
   border-radius: 16px;
   padding: 20px;
-  box-shadow: 0 4px 16px rgba(31, 45, 61, 0.04);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.22);
 }
 
 .step-header {
@@ -105,7 +112,7 @@ body {
   height: 28px;
   border-radius: 50%;
   background-color: var(--primary);
-  color: #ffffff;
+  color: #f4f8f7;
   font-size: 0.85rem;
   font-weight: 700;
   display: flex;
@@ -121,6 +128,7 @@ body {
 .card h2 {
   font-size: 1.15rem;
   font-weight: 600;
+  color: var(--text-main);
 }
 
 .card p {
@@ -142,7 +150,7 @@ body {
   font-size: 1rem;
   font-weight: 600;
   text-decoration: none;
-  color: #ffffff;
+  color: #f4f8f7;
   transition: background-color 0.2s ease, transform 0.1s ease;
   -webkit-tap-highlight-color: transparent;
 }
@@ -172,6 +180,7 @@ body {
   margin-top: 14px;
   padding: 12px 14px;
   background-color: var(--warning-bg);
+  border: 1px solid var(--warning-border);
   color: var(--warning-text);
   border-radius: 10px;
   font-size: 0.85rem;
